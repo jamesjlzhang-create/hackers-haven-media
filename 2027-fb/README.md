@@ -1,6 +1,6 @@
 # 2027-fb：Facebook 专用照片帖（2026-12-21 Claude）
 
-从 `hackers-haven-par3/资料/` 里没用过的照片裁成 4:5（1080×1350），去掉 EXIF。F01–F08 是 2026-11-29 冬季实拍；F09–F21（3–5 月）还用了旧官网照片（只用 hole-1、3、5 和 clubhouse；hole-8、9 其实是 1 号洞，不用）、商店照片和一杆进洞墙。脚本在 hackers-haven-par3 `营销/Buffer待排-FB社区.csv` 同目录的说明里。排期和文案见 hackers-haven-par3 `营销/Buffer待排-FB社区.csv`。
+从 `hackers-haven-par3/资料/` 里没用过的照片裁成 4:5（1080×1350），去掉 EXIF。F01–F08 是 2026-11-29 冬季实拍；F09–F21（3–5 月）还用了旧官网照片（只用 hole-1、3、5 和 clubhouse；hole-8、9 其实是 1 号洞，不用）、商店照片和一杆进洞墙。脚本和说明在 hackers-haven-par3 `营销/FB社区配图/`。排期和文案见 hackers-haven-par3 `营销/Buffer待排-FB社区.csv`。
 
 | 编号 | 原照片 |
 | --- | --- |
