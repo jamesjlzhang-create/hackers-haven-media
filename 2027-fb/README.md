@@ -25,3 +25,24 @@
 | F19 | 商店 IMG_2914（门口的 Coco，裁近） |
 | F20 | P23（发球垫） |
 | F21 | 一杆进洞墙 6-2025至2026 |
+
+## F22–F35（6–8 月，2026-12-21 晚加）
+
+官网 `website/src/assets/photos/` 的夏天实拍（鹿、打球的人、球道、锦标赛推杆赛），脚本 `make_fb3.py` 在 hackers-haven-par3 `营销/FB社区配图/`。
+
+| 编号 | 原照片 |
+| --- | --- |
+| F22 | fairway-sunny-shadows |
+| F23 | doe-with-twin-fawns |
+| F24 | friends-walking-fairway |
+| F25 | green-orange-flag-sunny |
+| F26 | doe-and-fawn-on-green |
+| F27 | buck-close-up |
+| F28 | golfer-chipping-on-fairway |
+| F29 | striped-fairway-treeline |
+| F30 | two-deer-on-lawn |
+| F31 | friends-at-flag-sunny-day |
+| F32 | tournament-putting-contest-crowd |
+| F33 | deer-and-fawn-on-green-by-flag-sign |
+| F34 | deer-resting-under-tree |
+| F35 | striped-fairway-wide |
