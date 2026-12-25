@@ -59,3 +59,18 @@
 | F46 | 官网 clubhouse-pro-shop（整张） |
 | F47 | 官网 7th-annual-tournament-2025（整张） |
 | F48 | 官网 early-spring-fairway-off-season |
+
+## 2026-12-25 查错后重做（Claude）
+
+脚本 `make_fb5.py` 在 hackers-haven-par3 `营销/FB社区配图/`。旧图在本仓库 git 历史里。
+
+| 编号 | 改动 |
+| --- | --- |
+| F12 | 裁到只剩零食架（原图拍到收款二维码、破边柜台、价格牌） |
+| F15、F17、F20 | 冬天落叶照换成夏天洞照（7、6、2 号洞） |
+| F19 | 裁掉右下角「CLOSED 2–4 PM」黑板 |
+| F33 | 改方形，小鹿不再被切掉头 |
+| F46 | 换成商店 IMG_2904（原图是 2021 年，窗上有第三届比赛海报和防疫告示） |
+| F50 | 新：球场 1980 年代自己登的广告「HEY LADIES, FREE GOLF LESSONS」（官网关于页同一张） |
+| F51 | 新：4 号洞夏天照 |
+| F52 | 新：官网 6th-annual-tournament-2024 |
