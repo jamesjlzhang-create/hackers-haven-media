@@ -6,7 +6,7 @@ Only finished, approved posts go in the main-branch folders. Nothing private.
 
 - Raw URL: `https://raw.githubusercontent.com/jamesjlzhang-create/hackers-haven-media/main/<folder>/<file>`
 - Folders by posting month: `2027-01/`, `2027-02/` …
-- Videos: H.264 MP4, 1080×1920, no audio, under 20 MB each.
+- Videos: H.264 MP4, 1080×1920, **with AAC audio** (since 2026-12-25; silent files get natural course sound + light music added first), under 30 MB each.
 
 ## Raw footage (source material, not for posting as-is)
 
