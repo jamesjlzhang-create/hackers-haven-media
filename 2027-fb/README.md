@@ -74,3 +74,4 @@
 | F50 | 新：球场 1980 年代自己登的广告「HEY LADIES, FREE GOLF LESSONS」（官网关于页同一张） |
 | F51 | 新：4 号洞夏天照 |
 | F52 | 新：官网 6th-annual-tournament-2024 |
+| F53 | 新（12-29）：Coco 在 7 号洞发球垫，实拍原片 hole7-IMG_2884 第 4 秒，裁 4:5，远处停的车虚化 |
